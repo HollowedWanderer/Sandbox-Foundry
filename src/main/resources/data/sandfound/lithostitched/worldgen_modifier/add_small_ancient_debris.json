@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": "sandfound:ore_ancient_debris_small",
+  "step": "underground_ores"
+}

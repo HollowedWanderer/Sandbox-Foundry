@@ -1,0 +1,7 @@
+classTweaker v2 official
+
+transitive-extend-enum net/minecraft/world/level/Explosion$BlockInteraction SANDFOUND_FORTUNE
+
+accessible class net/minecraft/world/level/ServerExplosion$StackCollector
+accessible field net/minecraft/world/level/ServerExplosion$StackCollector pos Lnet/minecraft/core/BlockPos;
+accessible field net/minecraft/world/level/ServerExplosion$StackCollector stack Lnet/minecraft/world/item/ItemStack;
