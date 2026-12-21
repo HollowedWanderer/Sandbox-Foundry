@@ -1,5 +1,6 @@
 package hollowed.sandfound;
 
+import hollowed.sandfound.index.SandboxFoundryRecipeSerializer;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -22,6 +23,8 @@ public class SandboxFoundry implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+
+		SandboxFoundryRecipeSerializer.initialize();
 	}
 
 	public static Identifier id(String path) {

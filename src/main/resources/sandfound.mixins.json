@@ -3,6 +3,7 @@
   "package": "hollowed.sandfound.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "AirResistanceTweaker",
     "BlockInteractionMixin",
     "ServerExplosionMixin",
     "ServerLevelMixin",

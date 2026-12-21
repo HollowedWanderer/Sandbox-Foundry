@@ -1,0 +1,7 @@
+{
+  "type": "sandfound:crafting_special_repair_tool",
+  "ingredients": [
+    "#sandfound:wooden_tools",
+    "#minecraft:wooden_tool_materials"
+  ]
+}
